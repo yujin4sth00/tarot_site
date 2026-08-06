@@ -8,7 +8,8 @@ public record CardSeedDto(
         String arcana,
         String suit,
         int number,
-        Keywords keywords
+        Keywords keywords,
+        String imageUrl
 ) {
     public record Keywords(List<String> upright, List<String> reversed) {
     }
