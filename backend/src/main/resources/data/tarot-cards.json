@@ -1,0 +1,1406 @@
+[
+  {
+    "nameKo": "바보",
+    "nameEn": "The Fool",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 0,
+    "keywords": {
+      "upright": [
+        "새로운 시작",
+        "순수함"
+      ],
+      "reversed": [
+        "무모함",
+        "경솔함"
+      ]
+    },
+    "imageUrl": "/images/cards/the-fool.jpg"
+  },
+  {
+    "nameKo": "마법사",
+    "nameEn": "The Magician",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 1,
+    "keywords": {
+      "upright": [
+        "창조력",
+        "의지력"
+      ],
+      "reversed": [
+        "능력 낭비",
+        "자신감 부족"
+      ]
+    },
+    "imageUrl": "/images/cards/the-magician.jpg"
+  },
+  {
+    "nameKo": "여사제",
+    "nameEn": "The High Priestess",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 2,
+    "keywords": {
+      "upright": [
+        "직관",
+        "신비"
+      ],
+      "reversed": [
+        "비밀",
+        "판단력 흐림"
+      ]
+    },
+    "imageUrl": "/images/cards/the-high-priestess.jpg"
+  },
+  {
+    "nameKo": "여황제",
+    "nameEn": "The Empress",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 3,
+    "keywords": {
+      "upright": [
+        "풍요",
+        "모성애"
+      ],
+      "reversed": [
+        "의존",
+        "과잉보호"
+      ]
+    },
+    "imageUrl": "/images/cards/the-empress.jpg"
+  },
+  {
+    "nameKo": "황제",
+    "nameEn": "The Emperor",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 4,
+    "keywords": {
+      "upright": [
+        "권위",
+        "안정"
+      ],
+      "reversed": [
+        "독선",
+        "경직됨"
+      ]
+    },
+    "imageUrl": "/images/cards/the-emperor.jpg"
+  },
+  {
+    "nameKo": "교황",
+    "nameEn": "The Hierophant",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 5,
+    "keywords": {
+      "upright": [
+        "전통",
+        "가르침"
+      ],
+      "reversed": [
+        "반항",
+        "독단"
+      ]
+    },
+    "imageUrl": "/images/cards/the-hierophant.jpg"
+  },
+  {
+    "nameKo": "연인",
+    "nameEn": "The Lovers",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 6,
+    "keywords": {
+      "upright": [
+        "사랑",
+        "조화"
+      ],
+      "reversed": [
+        "갈등",
+        "잘못된 선택"
+      ]
+    },
+    "imageUrl": "/images/cards/the-lovers.jpg"
+  },
+  {
+    "nameKo": "전차",
+    "nameEn": "The Chariot",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 7,
+    "keywords": {
+      "upright": [
+        "승리",
+        "추진력"
+      ],
+      "reversed": [
+        "방향 상실",
+        "침체"
+      ]
+    },
+    "imageUrl": "/images/cards/the-chariot.jpg"
+  },
+  {
+    "nameKo": "힘",
+    "nameEn": "Strength",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 8,
+    "keywords": {
+      "upright": [
+        "용기",
+        "인내"
+      ],
+      "reversed": [
+        "자기 의심",
+        "나약함"
+      ]
+    },
+    "imageUrl": "/images/cards/strength.jpg"
+  },
+  {
+    "nameKo": "은둔자",
+    "nameEn": "The Hermit",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 9,
+    "keywords": {
+      "upright": [
+        "성찰",
+        "지혜"
+      ],
+      "reversed": [
+        "고립",
+        "소통 단절"
+      ]
+    },
+    "imageUrl": "/images/cards/the-hermit.jpg"
+  },
+  {
+    "nameKo": "운명의 수레바퀴",
+    "nameEn": "Wheel of Fortune",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 10,
+    "keywords": {
+      "upright": [
+        "전환점",
+        "기회"
+      ],
+      "reversed": [
+        "불운",
+        "정체"
+      ]
+    },
+    "imageUrl": "/images/cards/wheel-of-fortune.jpg"
+  },
+  {
+    "nameKo": "정의",
+    "nameEn": "Justice",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 11,
+    "keywords": {
+      "upright": [
+        "공정함",
+        "균형"
+      ],
+      "reversed": [
+        "불공정",
+        "편견"
+      ]
+    },
+    "imageUrl": "/images/cards/justice.jpg"
+  },
+  {
+    "nameKo": "매달린 사람",
+    "nameEn": "The Hanged Man",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 12,
+    "keywords": {
+      "upright": [
+        "관점의 전환",
+        "기다림"
+      ],
+      "reversed": [
+        "정체",
+        "저항"
+      ]
+    },
+    "imageUrl": "/images/cards/the-hanged-man.jpg"
+  },
+  {
+    "nameKo": "죽음",
+    "nameEn": "Death",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 13,
+    "keywords": {
+      "upright": [
+        "변화",
+        "전환"
+      ],
+      "reversed": [
+        "변화에 대한 저항",
+        "두려움"
+      ]
+    },
+    "imageUrl": "/images/cards/death.jpg"
+  },
+  {
+    "nameKo": "절제",
+    "nameEn": "Temperance",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 14,
+    "keywords": {
+      "upright": [
+        "균형",
+        "조화"
+      ],
+      "reversed": [
+        "불균형",
+        "조급함"
+      ]
+    },
+    "imageUrl": "/images/cards/temperance.jpg"
+  },
+  {
+    "nameKo": "악마",
+    "nameEn": "The Devil",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 15,
+    "keywords": {
+      "upright": [
+        "집착",
+        "유혹"
+      ],
+      "reversed": [
+        "속박에서의 해방",
+        "극복"
+      ]
+    },
+    "imageUrl": "/images/cards/the-devil.jpg"
+  },
+  {
+    "nameKo": "탑",
+    "nameEn": "The Tower",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 16,
+    "keywords": {
+      "upright": [
+        "급격한 변화",
+        "깨달음"
+      ],
+      "reversed": [
+        "변화에 대한 두려움",
+        "지연된 파국"
+      ]
+    },
+    "imageUrl": "/images/cards/the-tower.jpg"
+  },
+  {
+    "nameKo": "별",
+    "nameEn": "The Star",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 17,
+    "keywords": {
+      "upright": [
+        "희망",
+        "영감"
+      ],
+      "reversed": [
+        "절망",
+        "자신감 상실"
+      ]
+    },
+    "imageUrl": "/images/cards/the-star.jpg"
+  },
+  {
+    "nameKo": "달",
+    "nameEn": "The Moon",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 18,
+    "keywords": {
+      "upright": [
+        "불안",
+        "혼란"
+      ],
+      "reversed": [
+        "혼란 해소",
+        "두려움 극복"
+      ]
+    },
+    "imageUrl": "/images/cards/the-moon.jpg"
+  },
+  {
+    "nameKo": "태양",
+    "nameEn": "The Sun",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 19,
+    "keywords": {
+      "upright": [
+        "성공",
+        "활력"
+      ],
+      "reversed": [
+        "일시적 좌절",
+        "자신감 저하"
+      ]
+    },
+    "imageUrl": "/images/cards/the-sun.jpg"
+  },
+  {
+    "nameKo": "심판",
+    "nameEn": "Judgement",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 20,
+    "keywords": {
+      "upright": [
+        "각성",
+        "재평가"
+      ],
+      "reversed": [
+        "자기 비판",
+        "후회"
+      ]
+    },
+    "imageUrl": "/images/cards/judgement.jpg"
+  },
+  {
+    "nameKo": "세계",
+    "nameEn": "The World",
+    "arcana": "MAJOR",
+    "suit": null,
+    "number": 21,
+    "keywords": {
+      "upright": [
+        "완성",
+        "성취"
+      ],
+      "reversed": [
+        "미완성",
+        "지연"
+      ]
+    },
+    "imageUrl": "/images/cards/the-world.jpg"
+  },
+  {
+    "nameKo": "완드 에이스",
+    "nameEn": "Ace of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 1,
+    "keywords": {
+      "upright": [
+        "새로운 열정",
+        "영감"
+      ],
+      "reversed": [
+        "동기 부족",
+        "지연"
+      ]
+    },
+    "imageUrl": "/images/cards/ace-of-wands.jpg"
+  },
+  {
+    "nameKo": "완드 2",
+    "nameEn": "Two of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 2,
+    "keywords": {
+      "upright": [
+        "계획",
+        "결정"
+      ],
+      "reversed": [
+        "우유부단",
+        "두려움"
+      ]
+    },
+    "imageUrl": "/images/cards/two-of-wands.jpg"
+  },
+  {
+    "nameKo": "완드 3",
+    "nameEn": "Three of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 3,
+    "keywords": {
+      "upright": [
+        "확장",
+        "예상"
+      ],
+      "reversed": [
+        "지연된 성과",
+        "좌절"
+      ]
+    },
+    "imageUrl": "/images/cards/three-of-wands.jpg"
+  },
+  {
+    "nameKo": "완드 4",
+    "nameEn": "Four of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 4,
+    "keywords": {
+      "upright": [
+        "축하",
+        "안정"
+      ],
+      "reversed": [
+        "불안정",
+        "갈등"
+      ]
+    },
+    "imageUrl": "/images/cards/four-of-wands.jpg"
+  },
+  {
+    "nameKo": "완드 5",
+    "nameEn": "Five of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 5,
+    "keywords": {
+      "upright": [
+        "경쟁",
+        "갈등"
+      ],
+      "reversed": [
+        "갈등 회피",
+        "타협"
+      ]
+    },
+    "imageUrl": "/images/cards/five-of-wands.jpg"
+  },
+  {
+    "nameKo": "완드 6",
+    "nameEn": "Six of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 6,
+    "keywords": {
+      "upright": [
+        "승리",
+        "인정"
+      ],
+      "reversed": [
+        "자만",
+        "인정받지 못함"
+      ]
+    },
+    "imageUrl": "/images/cards/six-of-wands.jpg"
+  },
+  {
+    "nameKo": "완드 7",
+    "nameEn": "Seven of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 7,
+    "keywords": {
+      "upright": [
+        "방어",
+        "도전"
+      ],
+      "reversed": [
+        "압도됨",
+        "포기"
+      ]
+    },
+    "imageUrl": "/images/cards/seven-of-wands.jpg"
+  },
+  {
+    "nameKo": "완드 8",
+    "nameEn": "Eight of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 8,
+    "keywords": {
+      "upright": [
+        "빠른 진행",
+        "움직임"
+      ],
+      "reversed": [
+        "지연",
+        "조급함"
+      ]
+    },
+    "imageUrl": "/images/cards/eight-of-wands.jpg"
+  },
+  {
+    "nameKo": "완드 9",
+    "nameEn": "Nine of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 9,
+    "keywords": {
+      "upright": [
+        "인내",
+        "회복력"
+      ],
+      "reversed": [
+        "소진",
+        "방어적 태도"
+      ]
+    },
+    "imageUrl": "/images/cards/nine-of-wands.jpg"
+  },
+  {
+    "nameKo": "완드 10",
+    "nameEn": "Ten of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 10,
+    "keywords": {
+      "upright": [
+        "부담",
+        "책임"
+      ],
+      "reversed": [
+        "과부하",
+        "포기"
+      ]
+    },
+    "imageUrl": "/images/cards/ten-of-wands.jpg"
+  },
+  {
+    "nameKo": "완드 페이지",
+    "nameEn": "Page of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 11,
+    "keywords": {
+      "upright": [
+        "탐구심",
+        "열정"
+      ],
+      "reversed": [
+        "미숙함",
+        "방향성 부족"
+      ]
+    },
+    "imageUrl": "/images/cards/page-of-wands.jpg"
+  },
+  {
+    "nameKo": "완드 나이트",
+    "nameEn": "Knight of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 12,
+    "keywords": {
+      "upright": [
+        "모험",
+        "충동"
+      ],
+      "reversed": [
+        "성급함",
+        "무모함"
+      ]
+    },
+    "imageUrl": "/images/cards/knight-of-wands.jpg"
+  },
+  {
+    "nameKo": "완드 퀸",
+    "nameEn": "Queen of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 13,
+    "keywords": {
+      "upright": [
+        "자신감",
+        "독립성"
+      ],
+      "reversed": [
+        "질투",
+        "요구적 태도"
+      ]
+    },
+    "imageUrl": "/images/cards/queen-of-wands.jpg"
+  },
+  {
+    "nameKo": "완드 킹",
+    "nameEn": "King of Wands",
+    "arcana": "MINOR",
+    "suit": "WANDS",
+    "number": 14,
+    "keywords": {
+      "upright": [
+        "리더십",
+        "비전"
+      ],
+      "reversed": [
+        "독단",
+        "성급한 결정"
+      ]
+    },
+    "imageUrl": "/images/cards/king-of-wands.jpg"
+  },
+  {
+    "nameKo": "컵 에이스",
+    "nameEn": "Ace of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 1,
+    "keywords": {
+      "upright": [
+        "새로운 감정",
+        "사랑"
+      ],
+      "reversed": [
+        "감정 억제",
+        "공허함"
+      ]
+    },
+    "imageUrl": "/images/cards/ace-of-cups.jpg"
+  },
+  {
+    "nameKo": "컵 2",
+    "nameEn": "Two of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 2,
+    "keywords": {
+      "upright": [
+        "유대",
+        "파트너십"
+      ],
+      "reversed": [
+        "불균형",
+        "이별"
+      ]
+    },
+    "imageUrl": "/images/cards/two-of-cups.jpg"
+  },
+  {
+    "nameKo": "컵 3",
+    "nameEn": "Three of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 3,
+    "keywords": {
+      "upright": [
+        "우정",
+        "축하"
+      ],
+      "reversed": [
+        "과잉",
+        "갈등"
+      ]
+    },
+    "imageUrl": "/images/cards/three-of-cups.jpg"
+  },
+  {
+    "nameKo": "컵 4",
+    "nameEn": "Four of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 4,
+    "keywords": {
+      "upright": [
+        "권태",
+        "무관심"
+      ],
+      "reversed": [
+        "새로운 자각",
+        "수용"
+      ]
+    },
+    "imageUrl": "/images/cards/four-of-cups.jpg"
+  },
+  {
+    "nameKo": "컵 5",
+    "nameEn": "Five of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 5,
+    "keywords": {
+      "upright": [
+        "상실",
+        "후회"
+      ],
+      "reversed": [
+        "수용",
+        "회복"
+      ]
+    },
+    "imageUrl": "/images/cards/five-of-cups.jpg"
+  },
+  {
+    "nameKo": "컵 6",
+    "nameEn": "Six of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 6,
+    "keywords": {
+      "upright": [
+        "추억",
+        "순수함"
+      ],
+      "reversed": [
+        "과거에 얽매임",
+        "미성숙"
+      ]
+    },
+    "imageUrl": "/images/cards/six-of-cups.jpg"
+  },
+  {
+    "nameKo": "컵 7",
+    "nameEn": "Seven of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 7,
+    "keywords": {
+      "upright": [
+        "선택",
+        "환상"
+      ],
+      "reversed": [
+        "명확함",
+        "현실 자각"
+      ]
+    },
+    "imageUrl": "/images/cards/seven-of-cups.jpg"
+  },
+  {
+    "nameKo": "컵 8",
+    "nameEn": "Eight of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 8,
+    "keywords": {
+      "upright": [
+        "떠남",
+        "탐구"
+      ],
+      "reversed": [
+        "미련",
+        "정체"
+      ]
+    },
+    "imageUrl": "/images/cards/eight-of-cups.jpg"
+  },
+  {
+    "nameKo": "컵 9",
+    "nameEn": "Nine of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 9,
+    "keywords": {
+      "upright": [
+        "만족",
+        "소원 성취"
+      ],
+      "reversed": [
+        "과도한 탐닉",
+        "공허한 만족"
+      ]
+    },
+    "imageUrl": "/images/cards/nine-of-cups.jpg"
+  },
+  {
+    "nameKo": "컵 10",
+    "nameEn": "Ten of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 10,
+    "keywords": {
+      "upright": [
+        "행복",
+        "화합"
+      ],
+      "reversed": [
+        "불화",
+        "깨진 관계"
+      ]
+    },
+    "imageUrl": "/images/cards/ten-of-cups.jpg"
+  },
+  {
+    "nameKo": "컵 페이지",
+    "nameEn": "Page of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 11,
+    "keywords": {
+      "upright": [
+        "감수성",
+        "창의적 발상"
+      ],
+      "reversed": [
+        "미성숙한 감정",
+        "실망"
+      ]
+    },
+    "imageUrl": "/images/cards/page-of-cups.jpg"
+  },
+  {
+    "nameKo": "컵 나이트",
+    "nameEn": "Knight of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 12,
+    "keywords": {
+      "upright": [
+        "로맨스",
+        "매력"
+      ],
+      "reversed": [
+        "비현실적 기대",
+        "감정 기복"
+      ]
+    },
+    "imageUrl": "/images/cards/knight-of-cups.jpg"
+  },
+  {
+    "nameKo": "컵 퀸",
+    "nameEn": "Queen of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 13,
+    "keywords": {
+      "upright": [
+        "공감",
+        "직관"
+      ],
+      "reversed": [
+        "감정 과잉",
+        "불안정"
+      ]
+    },
+    "imageUrl": "/images/cards/queen-of-cups.jpg"
+  },
+  {
+    "nameKo": "컵 킹",
+    "nameEn": "King of Cups",
+    "arcana": "MINOR",
+    "suit": "CUPS",
+    "number": 14,
+    "keywords": {
+      "upright": [
+        "감정 통제",
+        "관대함"
+      ],
+      "reversed": [
+        "감정 억압",
+        "조작"
+      ]
+    },
+    "imageUrl": "/images/cards/king-of-cups.jpg"
+  },
+  {
+    "nameKo": "소드 에이스",
+    "nameEn": "Ace of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 1,
+    "keywords": {
+      "upright": [
+        "명료함",
+        "새로운 통찰"
+      ],
+      "reversed": [
+        "혼란",
+        "오판"
+      ]
+    },
+    "imageUrl": "/images/cards/ace-of-swords.jpg"
+  },
+  {
+    "nameKo": "소드 2",
+    "nameEn": "Two of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 2,
+    "keywords": {
+      "upright": [
+        "결정의 갈림길",
+        "균형"
+      ],
+      "reversed": [
+        "우유부단",
+        "정보 회피"
+      ]
+    },
+    "imageUrl": "/images/cards/two-of-swords.jpg"
+  },
+  {
+    "nameKo": "소드 3",
+    "nameEn": "Three of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 3,
+    "keywords": {
+      "upright": [
+        "상심",
+        "슬픔"
+      ],
+      "reversed": [
+        "치유",
+        "용서"
+      ]
+    },
+    "imageUrl": "/images/cards/three-of-swords.jpg"
+  },
+  {
+    "nameKo": "소드 4",
+    "nameEn": "Four of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 4,
+    "keywords": {
+      "upright": [
+        "휴식",
+        "회복"
+      ],
+      "reversed": [
+        "소진",
+        "정체된 휴식"
+      ]
+    },
+    "imageUrl": "/images/cards/four-of-swords.jpg"
+  },
+  {
+    "nameKo": "소드 5",
+    "nameEn": "Five of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 5,
+    "keywords": {
+      "upright": [
+        "갈등",
+        "패배"
+      ],
+      "reversed": [
+        "화해",
+        "후유증"
+      ]
+    },
+    "imageUrl": "/images/cards/five-of-swords.jpg"
+  },
+  {
+    "nameKo": "소드 6",
+    "nameEn": "Six of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 6,
+    "keywords": {
+      "upright": [
+        "이행",
+        "회복"
+      ],
+      "reversed": [
+        "정체된 이행",
+        "미해결"
+      ]
+    },
+    "imageUrl": "/images/cards/six-of-swords.jpg"
+  },
+  {
+    "nameKo": "소드 7",
+    "nameEn": "Seven of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 7,
+    "keywords": {
+      "upright": [
+        "전략",
+        "회피"
+      ],
+      "reversed": [
+        "발각",
+        "자기 기만"
+      ]
+    },
+    "imageUrl": "/images/cards/seven-of-swords.jpg"
+  },
+  {
+    "nameKo": "소드 8",
+    "nameEn": "Eight of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 8,
+    "keywords": {
+      "upright": [
+        "속박",
+        "제한된 사고"
+      ],
+      "reversed": [
+        "자기 해방",
+        "인식 전환"
+      ]
+    },
+    "imageUrl": "/images/cards/eight-of-swords.jpg"
+  },
+  {
+    "nameKo": "소드 9",
+    "nameEn": "Nine of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 9,
+    "keywords": {
+      "upright": [
+        "불안",
+        "걱정"
+      ],
+      "reversed": [
+        "절망에서 벗어남",
+        "회복"
+      ]
+    },
+    "imageUrl": "/images/cards/nine-of-swords.jpg"
+  },
+  {
+    "nameKo": "소드 10",
+    "nameEn": "Ten of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 10,
+    "keywords": {
+      "upright": [
+        "끝",
+        "배신"
+      ],
+      "reversed": [
+        "회복의 시작",
+        "저항"
+      ]
+    },
+    "imageUrl": "/images/cards/ten-of-swords.jpg"
+  },
+  {
+    "nameKo": "소드 페이지",
+    "nameEn": "Page of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 11,
+    "keywords": {
+      "upright": [
+        "호기심",
+        "경계심"
+      ],
+      "reversed": [
+        "성급한 판단",
+        "소문"
+      ]
+    },
+    "imageUrl": "/images/cards/page-of-swords.jpg"
+  },
+  {
+    "nameKo": "소드 나이트",
+    "nameEn": "Knight of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 12,
+    "keywords": {
+      "upright": [
+        "행동력",
+        "결단력"
+      ],
+      "reversed": [
+        "성급함",
+        "공격성"
+      ]
+    },
+    "imageUrl": "/images/cards/knight-of-swords.jpg"
+  },
+  {
+    "nameKo": "소드 퀸",
+    "nameEn": "Queen of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 13,
+    "keywords": {
+      "upright": [
+        "명료한 사고",
+        "독립성"
+      ],
+      "reversed": [
+        "냉정함",
+        "비판적 태도"
+      ]
+    },
+    "imageUrl": "/images/cards/queen-of-swords.jpg"
+  },
+  {
+    "nameKo": "소드 킹",
+    "nameEn": "King of Swords",
+    "arcana": "MINOR",
+    "suit": "SWORDS",
+    "number": 14,
+    "keywords": {
+      "upright": [
+        "권위",
+        "논리"
+      ],
+      "reversed": [
+        "독단",
+        "냉혹함"
+      ]
+    },
+    "imageUrl": "/images/cards/king-of-swords.jpg"
+  },
+  {
+    "nameKo": "펜타클 에이스",
+    "nameEn": "Ace of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 1,
+    "keywords": {
+      "upright": [
+        "새로운 기회",
+        "물질적 안정"
+      ],
+      "reversed": [
+        "기회 상실",
+        "계획 부족"
+      ]
+    },
+    "imageUrl": "/images/cards/ace-of-pentacles.jpg"
+  },
+  {
+    "nameKo": "펜타클 2",
+    "nameEn": "Two of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 2,
+    "keywords": {
+      "upright": [
+        "균형",
+        "적응"
+      ],
+      "reversed": [
+        "불균형",
+        "과부하"
+      ]
+    },
+    "imageUrl": "/images/cards/two-of-pentacles.jpg"
+  },
+  {
+    "nameKo": "펜타클 3",
+    "nameEn": "Three of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 3,
+    "keywords": {
+      "upright": [
+        "협업",
+        "숙련"
+      ],
+      "reversed": [
+        "불협화음",
+        "낮은 기준"
+      ]
+    },
+    "imageUrl": "/images/cards/three-of-pentacles.jpg"
+  },
+  {
+    "nameKo": "펜타클 4",
+    "nameEn": "Four of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 4,
+    "keywords": {
+      "upright": [
+        "안정",
+        "보수적 태도"
+      ],
+      "reversed": [
+        "집착",
+        "인색함"
+      ]
+    },
+    "imageUrl": "/images/cards/four-of-pentacles.jpg"
+  },
+  {
+    "nameKo": "펜타클 5",
+    "nameEn": "Five of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 5,
+    "keywords": {
+      "upright": [
+        "결핍",
+        "어려움"
+      ],
+      "reversed": [
+        "회복",
+        "도움"
+      ]
+    },
+    "imageUrl": "/images/cards/five-of-pentacles.jpg"
+  },
+  {
+    "nameKo": "펜타클 6",
+    "nameEn": "Six of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 6,
+    "keywords": {
+      "upright": [
+        "나눔",
+        "관대함"
+      ],
+      "reversed": [
+        "불공평",
+        "조건부 도움"
+      ]
+    },
+    "imageUrl": "/images/cards/six-of-pentacles.jpg"
+  },
+  {
+    "nameKo": "펜타클 7",
+    "nameEn": "Seven of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 7,
+    "keywords": {
+      "upright": [
+        "인내",
+        "장기적 투자"
+      ],
+      "reversed": [
+        "조급함",
+        "성과 부족"
+      ]
+    },
+    "imageUrl": "/images/cards/seven-of-pentacles.jpg"
+  },
+  {
+    "nameKo": "펜타클 8",
+    "nameEn": "Eight of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 8,
+    "keywords": {
+      "upright": [
+        "숙련",
+        "성실함"
+      ],
+      "reversed": [
+        "태만",
+        "완벽주의"
+      ]
+    },
+    "imageUrl": "/images/cards/eight-of-pentacles.jpg"
+  },
+  {
+    "nameKo": "펜타클 9",
+    "nameEn": "Nine of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 9,
+    "keywords": {
+      "upright": [
+        "풍요",
+        "자립"
+      ],
+      "reversed": [
+        "과로",
+        "재정적 불안"
+      ]
+    },
+    "imageUrl": "/images/cards/nine-of-pentacles.jpg"
+  },
+  {
+    "nameKo": "펜타클 10",
+    "nameEn": "Ten of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 10,
+    "keywords": {
+      "upright": [
+        "유산",
+        "안정된 기반"
+      ],
+      "reversed": [
+        "재정적 손실",
+        "가족 갈등"
+      ]
+    },
+    "imageUrl": "/images/cards/ten-of-pentacles.jpg"
+  },
+  {
+    "nameKo": "펜타클 페이지",
+    "nameEn": "Page of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 11,
+    "keywords": {
+      "upright": [
+        "학습",
+        "새로운 기회 모색"
+      ],
+      "reversed": [
+        "미숙한 계획",
+        "게으름"
+      ]
+    },
+    "imageUrl": "/images/cards/page-of-pentacles.jpg"
+  },
+  {
+    "nameKo": "펜타클 나이트",
+    "nameEn": "Knight of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 12,
+    "keywords": {
+      "upright": [
+        "근면",
+        "신뢰성"
+      ],
+      "reversed": [
+        "정체",
+        "지루함"
+      ]
+    },
+    "imageUrl": "/images/cards/knight-of-pentacles.jpg"
+  },
+  {
+    "nameKo": "펜타클 퀸",
+    "nameEn": "Queen of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 13,
+    "keywords": {
+      "upright": [
+        "현실적 감각",
+        "양육"
+      ],
+      "reversed": [
+        "일과 삶의 불균형",
+        "과보호"
+      ]
+    },
+    "imageUrl": "/images/cards/queen-of-pentacles.jpg"
+  },
+  {
+    "nameKo": "펜타클 킹",
+    "nameEn": "King of Pentacles",
+    "arcana": "MINOR",
+    "suit": "PENTACLES",
+    "number": 14,
+    "keywords": {
+      "upright": [
+        "풍요",
+        "안정적 리더십"
+      ],
+      "reversed": [
+        "물질주의",
+        "완고함"
+      ]
+    },
+    "imageUrl": "/images/cards/king-of-pentacles.jpg"
+  }
+]
