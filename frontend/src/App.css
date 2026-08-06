@@ -107,26 +107,38 @@
   font-size: 14px;
 }
 
-.selecting-section {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 16px;
+.card-deck {
+  display: grid;
+  gap: 8px;
+  justify-content: center;
+  overflow-x: auto;
+  max-width: 100%;
+  padding: 4px;
 }
 
-.card-deck {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  max-width: 640px;
+.card-deck.variant-major {
+  grid-template-columns: repeat(5, 64px);
+}
+
+.card-deck.variant-all {
+  grid-template-columns: repeat(13, 40px);
+  gap: 4px;
+}
+
+.card-back,
+.revealed-card {
+  width: 64px;
+  height: 100px;
+  border-radius: 8px;
+}
+
+.card-deck.variant-all .card-back,
+.card-deck.variant-all .revealed-card {
+  width: 40px;
+  height: 62px;
 }
 
 .card-back {
-  width: 72px;
-  height: 112px;
-  border-radius: 8px;
   border: 1px solid var(--accent-border);
   background: var(--accent-bg);
   color: var(--accent);
@@ -134,16 +146,45 @@
   font-weight: 700;
   letter-spacing: 1px;
   cursor: pointer;
-  transition: transform 0.2s, opacity 0.2s;
+  transition: transform 0.2s;
 }
 
-.card-back:hover:not(:disabled) {
+.card-deck.variant-all .card-back {
+  font-size: 8px;
+  letter-spacing: 0.5px;
+}
+
+.card-back:hover {
   transform: translateY(-4px);
 }
 
-.card-back.is-picked {
-  opacity: 0.25;
-  cursor: default;
+.revealed-card {
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.revealed-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.revealed-card.is-reversed img {
+  transform: rotate(180deg);
+}
+
+.deck-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.error-text {
+  color: #d33;
 }
 
 .result-keywords {
