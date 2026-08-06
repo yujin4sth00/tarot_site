@@ -1,59 +1,77 @@
 import { useCallback, useState } from 'react'
-import { mockCards } from '../data/mockCards'
+import { fetchCards } from '../api/cardApi'
 
-// TODO: 5단계(기능 구현)에서 백엔드 카드 뽑기 API 호출로 교체 예정.
-// 지금은 mockCards를 사용한 프론트 구조/흐름 검증용 로직입니다.
+const randomOrientation = () => (Math.random() < 0.5 ? 'UPRIGHT' : 'REVERSED')
+
+function shuffle(array) {
+  const copy = [...array]
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[copy[i], copy[j]] = [copy[j], copy[i]]
+  }
+  return copy
+}
+
 export function useCardDraw({ count, arcanaScope, drawMode }) {
-  const [phase, setPhase] = useState('idle') // idle | selecting | result
-  const [pool, setPool] = useState([])
-  const [drawnCards, setDrawnCards] = useState([])
+  const [phase, setPhase] = useState('idle') // idle | loading | deck | result
+  const [deck, setDeck] = useState([])
+  const [revealed, setRevealed] = useState([]) // [{ card, orientation }]
+  const [error, setError] = useState(null)
 
-  const randomOrientation = () => (Math.random() < 0.5 ? 'UPRIGHT' : 'REVERSED')
+  const startDraw = useCallback(async () => {
+    setPhase('loading')
+    setError(null)
+    try {
+      const cards = await fetchCards(arcanaScope)
+      const shuffled = shuffle(cards)
+      setDeck(shuffled)
 
-  const startDraw = useCallback(() => {
-    const scoped = mockCards.filter((card) =>
-      arcanaScope === 'MAJOR' ? card.arcana === 'MAJOR' : true,
-    )
-    const shuffled = [...scoped].sort(() => Math.random() - 0.5)
-
-    if (drawMode === 'random') {
-      const picked = shuffled.slice(0, count).map((card) => ({
-        card,
-        orientation: randomOrientation(),
-      }))
-      setDrawnCards(picked)
-      setPhase('result')
-    } else {
-      setPool(shuffled)
-      setDrawnCards([])
-      setPhase('selecting')
+      if (drawMode === 'random') {
+        // 뽑힌 카드가 격자 안에서도 무작위 위치에 흩어지도록 인덱스를 무작위로 고른다.
+        const positions = new Set()
+        while (positions.size < Math.min(count, shuffled.length)) {
+          positions.add(Math.floor(Math.random() * shuffled.length))
+        }
+        const picked = [...positions].map((i) => ({
+          card: shuffled[i],
+          orientation: randomOrientation(),
+        }))
+        setRevealed(picked)
+      } else {
+        setRevealed([])
+      }
+      setPhase('deck')
+    } catch (err) {
+      console.error(err)
+      setError('카드를 불러오지 못했습니다. 백엔드 서버 상태를 확인해주세요.')
+      setPhase('idle')
     }
   }, [count, arcanaScope, drawMode])
 
   const pickCard = useCallback(
     (index) => {
-      if (phase !== 'selecting') return
-      if (drawnCards.length >= count) return
+      if (phase !== 'deck' || drawMode !== 'manual') return
+      if (revealed.length >= count) return
 
-      const card = pool[index]
+      const card = deck[index]
       if (!card) return
-      if (drawnCards.some((d) => d.card.id === card.id)) return
+      if (revealed.some((r) => r.card.id === card.id)) return
 
-      const next = [...drawnCards, { card, orientation: randomOrientation() }]
-      setDrawnCards(next)
-
-      if (next.length >= count) {
-        setPhase('result')
-      }
+      setRevealed((prev) => [...prev, { card, orientation: randomOrientation() }])
     },
-    [phase, pool, drawnCards, count],
+    [phase, drawMode, deck, revealed, count],
   )
+
+  const proceedToResult = useCallback(() => {
+    if (revealed.length >= count) setPhase('result')
+  }, [revealed, count])
 
   const reset = useCallback(() => {
     setPhase('idle')
-    setPool([])
-    setDrawnCards([])
+    setDeck([])
+    setRevealed([])
+    setError(null)
   }, [])
 
-  return { phase, pool, drawnCards, startDraw, pickCard, reset }
+  return { phase, deck, revealed, error, startDraw, pickCard, proceedToResult, reset }
 }
