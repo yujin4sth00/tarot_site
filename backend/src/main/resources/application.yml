@@ -2,11 +2,8 @@ spring:
   application:
     name: tarot-api
 
-  datasource:
-    url: jdbc:mysql://localhost:3306/tarot_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Seoul&characterEncoding=UTF-8
-    username: tarot_user
-    password: tarot_pass
-    driver-class-name: com.mysql.cj.jdbc.Driver
+  profiles:
+    active: local
 
   jpa:
     hibernate:
