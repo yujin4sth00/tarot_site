@@ -48,6 +48,7 @@ public class CardDataSeeder implements ApplicationRunner {
                 .arcana(Arcana.valueOf(dto.arcana()))
                 .suit(dto.suit() == null ? null : Suit.valueOf(dto.suit()))
                 .number(dto.number())
+                .imageUrl(dto.imageUrl())
                 .build();
 
         dto.keywords().upright().forEach(keyword ->
